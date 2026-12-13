@@ -14,6 +14,25 @@
 
 ---
 
+## Official Downloads — Latest Version (v1.0.13)
+
+> **Official Verified Source:** Always download **ShivaayMusic** (*Shivaay Music app by Priyanshu Yadav / Shivaay20005*) from **[shivaay20005.github.io/shivaaymusic.html](https://shivaay20005.github.io/shivaaymusic.html)** or official **GitHub Releases** below (includes `SHA256SUMS` verification — safer than third-party APK mirrors such as Appteka). Not related to the 2016 *Shivaay* movie soundtrack.
+
+| Platform | Variant | Direct Official Link | Size |
+|---|---|---|---|
+| **Android APK** | `arm64-v8a` (Recommended) | [ShivaayMusic-v1.0.13-Android-arm64-v8a.apk](https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-arm64-v8a.apk) | 29.6 MB |
+| **Android APK** | Universal (All Devices) | [ShivaayMusic-v1.0.13-Android-Universal.apk](https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-Universal.apk) | 76.8 MB |
+| **Android APK** | `armeabi-v7a` (32-bit) | [ShivaayMusic-v1.0.13-Android-armeabi-v7a.apk](https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-armeabi-v7a.apk) | 27.4 MB |
+| **Android APK** | `x86_64` | [ShivaayMusic-v1.0.13-Android-x86_64.apk](https://github.com/Shivaay20005/shivaaymusic/releases/download/1.0.13/ShivaayMusic-v1.0.13-Android-x86_64.apk) | 31.4 MB |
+| **Windows PC** | Setup Installer (`.exe`) | [ShivaayMusic-v1.0.13-Windows-Setup.exe](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Setup.exe) | 24.7 MB |
+| **Windows PC** | Portable Archive (`.zip`) | [ShivaayMusic-v1.0.13-Windows-Portable.zip](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/download/1.0.13/ShivaayMusic-v1.0.13-Windows-Portable.zip) | 32.6 MB |
+| **Web App** | Browser Player | [shivaaymusic.netlify.app](https://shivaaymusic.netlify.app/) | Instant |
+
+- **Official Download Hub:** https://shivaay20005.github.io/shivaaymusic.html
+- **Always Latest Releases:** [Android](https://github.com/Shivaay20005/shivaaymusic/releases/latest) · [Windows](https://github.com/Shivaay20005/ShivaayMusic-Windows-release/releases/latest)
+
+---
+
 ## Table of Contents
 
 - [Overview](#overview)
